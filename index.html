@@ -1,0 +1,503 @@
+<!doctype html>
+<html>
+  <head>
+    <title>হ্যালো জনগণ</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <h1 class="title"><span class="hello">হ্যালো</span> জনগণ</h1>
+    <p id="currentTime"></p>
+    <script src="script.js"></script>
+  </body>
+</html>
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>জাষ্ট.ফর.বিনোদন -ইঞ্জিন (নাকি?)</title>
+    <!-- Pixel Code - https://analytics.hs.vc/ -->
+    <script defer src="https://analytics.hs.vc/pixel/zuU4PfcYtAZALs0S"></script>
+    <!-- END Pixel Code -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Tiro+Bangla:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="favicon.jpg" />
+    <!-- SEO Meta Tags -->
+    <meta
+      name="description"
+      content="জাষ্ট.ফর.বিনোদন — মজার, রোস্টি, স্যাভেজ বাংলা সার্চ ইঞ্জিন, রসিকতা ও হাস্যকর ফলাফল।"
+    />
+    <meta
+      name="keywords"
+      content="বাংলা সার্চ, রোস্টি, স্যাভেজ, হাস্যকর, পাতা, গুগল পাতা বাংলা"
+    />
+    <link rel="canonical" href="https://জাষ্ট.ফর.বিনোদন.বাংলা/" />
+    <!-- Open Graph / Facebook -->
+    <meta
+      property="og:title"
+      content="জাষ্ট.ফর.বিনোদন.বাংলা - সেরা বাংলা সার্চ ইঞ্জিন"
+    />
+    <meta
+      property="og:description"
+      content="মজার, রোস্টি, স্যাভেজ বাংলা সার্চ ইঞ্জিন, রসিকতা ও হাস্যকর ফলাফল।"
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://জাষ্ট.ফর.বিনোদন.বাংলা-ক্রি.বাংলা/"
+    />
+    <meta property="og:image" content="/og-image.png" />
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="জাষ্ট.ফর.বিনোদন.বাংলা - সেরা বাংলা সার্চ ইঞ্জিন"
+    />
+    <meta
+      name="twitter:description"
+      content="মজার, রোস্টি, স্যাভেজ বাংলা সার্চ ইঞ্জিন, রসিকতা ও হাস্যকর ফলাফল।"
+    />
+    <meta name="twitter:image" content="/og-image.png" />
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "জাষ্ট.ফর.বিনোদন.বাংলা-ক্রি.বাংলা",
+        "url": "https://জাষ্ট.ফর.বিনোদন.বাংলা-ক্রি.বাংলা/",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://eজাষ্ট.ফর.বিনোদন.বাংলা-ক্রি.বাংলা/?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ======== HOME PAGE ======== -->
+    <div id="home-page">
+      <div class="logo-area">
+        <span class="logo-leaf">🍃</span>
+        <div class="logo-text">
+          <span>জা</span><span>ষ্ট</span><span>.</span><span>ফ</span
+          ><span>র</span><span>.বিনো</span><smapn>দন</smapn>
+        </div>
+        <div class="logo-sub">বিশ্বের সেরা সার্চ ইঞ্জিন — অবশ্যই নয়</div>
+      </div>
+
+      <div class="search-box-wrapper">
+        <input
+          class="search-input"
+          id="main-search"
+          type="text"
+          placeholder="যা খুশি লিখুন, হাসি পাবে..."
+          autocomplete="off"
+        />
+        <span class="search-icon" onclick="doSearch()">🔍</span>
+      </div>
+
+      <div class="search-btns">
+        <button onclick="doSearch()">🍃 ক্রোম চালানো বাদ দাও</button>
+        <button onclick="feelingLucky()">🎲 রোজা রাখো</button>
+      </div>
+
+      <div class="lucky-msg" id="lucky-msg"></div>
+
+      <div class="trending">
+        <div class="trending-title">🔥 আজকের ট্রেন্ডিং (সম্পূর্ণ বানোয়াট)</div>
+        <div class="trending-tags">
+          <span class="tag" onclick="searchTag('দাদা কিন্তু কট খাইছে')"
+            >🍛দাদা কিন্তু কট খাইছে</span
+          >
+          <span class="tag" onclick="searchTag('বস কেন বেতন দেয় না')"
+            >😤 বস কেন বেতন দেয় না</span
+          >
+          <span
+            class="tag"
+            onclick="searchTag('খুজে লাভ নাই ‍ুমি দাদা সিঙ্গাল')"
+            >বৌ খুজে লাভ নাই দাদা, তুমি তো সিঙ্গেল</span
+          >
+          <span class="tag" onclick="searchTag('পরীক্ষায় পাস করার ট্রিকস')"
+            >📚 পরীক্ষার ট্রিকস</span
+          >
+          <span class="tag" onclick="searchTag('রিকশাওয়ালা কোটিপতি')"
+            >🚲 রিকশাওয়ালা কোটিপতি</span
+          >
+          <span class="tag" onclick="searchTag('ঘুম থেকে না উঠার উপায়')"
+            >😴 ঘুম না ছাড়ার উপায়</span
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- ======== RESULTS PAGE ======== -->
+    <div id="results-page">
+      <div class="results-header">
+        <!-- TOP ROW: hamburger | logo | bell + avatar -->
+        <div class="header-top-row">
+          <!-- Left: Hamburger menu (mobile only) -->
+          <div class="header-left-icons">
+            <button class="header-icon-btn" title="মেনু">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#5f6368"
+                stroke-width="2"
+                stroke-linecap="round"
+              >
+                <line x1="3" y1="6" x2="21" y2="6" />
+                <line x1="3" y1="12" x2="21" y2="12" />
+                <line x1="3" y1="18" x2="21" y2="18" />
+              </svg>
+            </button>
+          </div>
+
+          <!-- Logo -->
+          <a class="header-logo" onclick="goHome()" style="cursor: pointer">
+            <span>ক্রি</span><span>কে</span><span>ট</span><span>.</span
+            ><span>খে</span><span>লা</span><span>.বাংলা</span>
+          </a>
+
+          <!-- Desktop inline search -->
+          <div class="header-search">
+            <input
+              type="text"
+              id="header-search"
+              autocomplete="off"
+              placeholder="খুইজ্জা বাইর কর..."
+            />
+            <span class="header-search-icon" onclick="doSearchFromHeader()">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#5f6368"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="11" cy="11" r="7" />
+                <line x1="16.5" y1="16.5" x2="22" y2="22" />
+              </svg>
+            </span>
+          </div>
+
+          <!-- Right: Bell + Avatar -->
+          <div class="header-icons header-right-icons">
+            <!-- Bell -->
+            <button class="header-icon-btn" title="নোটিফিকেশন">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#5f6368"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+                <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+              </svg>
+            </button>
+            <!-- Profile avatar -->
+            <button
+              class="header-icon-btn"
+              onclick="toggleApiKeyModal()"
+              title="API Settings"
+            >
+              <svg
+                width="22"
+                height="22"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3L15.5 7.5z"
+                ></path>
+              </svg>
+            </button>
+            <div class="header-avatar" title="প্রোফাইল">প</div>
+          </div>
+        </div>
+
+        <!-- MOBILE SEARCH ROW (Google-style pill) -->
+        <div class="header-search-row">
+          <!-- Search icon left -->
+          <span class="sr-icon" onclick="doSearchFromMobile()">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#5f6368"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="11" cy="11" r="7" />
+              <line x1="16.5" y1="16.5" x2="22" y2="22" />
+            </svg>
+          </span>
+
+          <input
+            type="text"
+            id="header-search-mobile"
+            autocomplete="off"
+            placeholder="অনুসন্ধান করুন..."
+            oninput="syncMobileSearch()"
+            onkeypress="handleMobileSearch(event)"
+          />
+
+          <!-- Google Mic icon -->
+          <span class="sr-icon" title="ভয়েস সার্চ">
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 -960 960 960"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                fill="#5f6368"
+                d="M480-400q-50 0-85-35t-35-85v-240q0-50 35-85t85-35q50 0 85 35t35 85v240q0 50-35 85t-85 35Zm-40 280v-123q-104-14-172-93t-68-184h80q0 83 58.5 141.5T480-320q83 0 141.5-58.5T680-520h80q0 105-68 184t-172 93v123h-80Z"
+              />
+            </svg>
+          </span>
+
+          <!-- Google Lens icon -->
+          <span class="sr-icon" title="ছবি দিয়ে খুঁজুন">
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 -960 960 960"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                fill="#5f6368"
+                d="M480-320q-50 0-85-35t-35-85q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35Zm240 160q-33 0-56.5-23.5T640-240q0-33 23.5-56.5T720-320q33 0 56.5 23.5T800-240q0 33-23.5 56.5T720-160Zm-440 40q-66 0-113-47t-47-113v-80h80v80q0 33 23.5 56.5T280-200h200v80H280Zm480-320v-160q0-33-23.5-56.5T680-680H280q-33 0-56.5 23.5T200-600v120h-80v-120q0-66 47-113t113-47h80l40-80h160l40 80h80q66 0 113 47t47 113v160h-80Z"
+              />
+            </svg>
+          </span>
+        </div>
+      </div>
+
+      <div class="results-body">
+        <div class="results-stats" id="results-stats"></div>
+        <div class="loading-dots" id="loading">
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+        </div>
+        <div id="results-container"></div>
+      </div>
+    </div>
+
+    <div class="site-footer">
+      ক্রিকেট.খেল.বাংলা — সম্পূর্ণ মজার জন্য বানানো 🍃<br />
+      Made With ❤️ By
+      <a
+        href="https://www.facebook.com/md.shaon.hossen.bappi"
+        target="_blank"
+        rel="noopener noreferrer"
+        >SM Shaon</a
+      >
+    </div>
+
+    <!-- ===== CUSTOM MODAL ===== -->
+    <div class="pata-overlay" id="pata-overlay" onclick="closeModal()">
+      <div class="pata-modal" onclick="event.stopPropagation()">
+        <span class="modal-emoji" id="modal-emoji">😂</span>
+        <h3 id="modal-title">শিরোনাম</h3>
+        <p id="modal-msg">বার্তা</p>
+        <div class="modal-actions">
+          <button
+            class="modal-close primary"
+            id="modal-btn-main"
+            onclick="closeModal()"
+          >
+            বুঝেছি! 👍
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== API KEY MODAL ===== -->
+    <div
+      class="pata-overlay"
+      id="api-key-overlay"
+      onclick="toggleApiKeyModal()"
+    >
+      <div class="pata-modal" onclick="event.stopPropagation()">
+        <span class="modal-emoji">🔑</span>
+        <h3>আপনার Groq API চাবি</h3>
+        <p>
+          মাল শেষ? নিজের Groq API Key দিয়ে আনলিমিটেড রোস্টিং এনজয় করুন! (এটি
+          আপনার ব্রাউজারেই সেভ থাকবে)
+        </p>
+        <input
+          type="text"
+          id="user-api-key"
+          placeholder="gsk_..."
+          autocomplete="off"
+        />
+        <div class="modal-actions">
+          <button class="modal-close primary" onclick="saveApiKey()">
+            সেভ করুন ✅
+          </button>
+          <button
+            class="modal-close"
+            onclick="clearApiKey()"
+            style="background: #ef4444"
+          >
+            মুছে ফেলুন 🗑️
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== TOAST ===== -->
+    <div class="pata-toast" id="pata-toast"></div>
+
+    <script src="script.js"></script>
+    <script>
+      // Save search query to server
+      function logSearch(query) {
+        if (!query || query.trim() === "") return;
+        fetch("?action=save_query", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ query: query }),
+        }).catch((err) => console.error("Failed to save query", err));
+      }
+
+      // Hook into search functions
+      setTimeout(() => {
+        if (typeof window.showResults === "function") {
+          const originalShowResults = window.showResults;
+          window.showResults = function (query) {
+            logSearch(query);
+            return originalShowResults.apply(this, arguments);
+          };
+        }
+        if (typeof window.showLocalResults === "function") {
+          const originalShowLocalResults = window.showLocalResults;
+          window.showLocalResults = function (query) {
+            logSearch(query);
+            return originalShowLocalResults.apply(this, arguments);
+          };
+        }
+      }, 500);
+
+      // UI Utilities
+      function showModal(title, msg, emoji = "😂") {
+        document.getElementById("modal-title").innerText = title;
+        document.getElementById("modal-msg").innerText = msg;
+        document.getElementById("modal-emoji").innerText = emoji;
+
+        // Reset button to default
+        const btn = document.getElementById("modal-btn-main");
+        btn.innerText = "বুঝেছি! 👍";
+        btn.onclick = closeModal;
+
+        document.getElementById("pata-overlay").classList.add("show");
+      }
+
+      function closeModal() {
+        document.getElementById("pata-overlay").classList.remove("show");
+      }
+
+      function showToast(msg) {
+        const t = document.getElementById("pata-toast");
+        t.innerText = msg;
+        t.classList.add("show");
+        setTimeout(() => t.classList.remove("show"), 3000);
+      }
+
+      // API Key Management
+      function toggleApiKeyModal() {
+        const overlay = document.getElementById("api-key-overlay");
+        const input = document.getElementById("user-api-key");
+        if (overlay.classList.contains("show")) {
+          overlay.classList.remove("show");
+        } else {
+          input.value = localStorage.getItem("user_groq_api_key") || "";
+          overlay.classList.add("show");
+        }
+      }
+
+      function saveApiKey() {
+        const key = document.getElementById("user-api-key").value.trim();
+        if (key.startsWith("gsk_")) {
+          localStorage.setItem("user_groq_api_key", key);
+          showToast("তুমি মামা কট 🚀");
+          toggleApiKeyModal();
+        } else {
+          showToast("সঠিক Groq চাবি (gsk_...) দিন! ❌");
+        }
+      }
+
+      function clearApiKey() {
+        localStorage.removeItem("user_groq_api_key");
+        document.getElementById("user-api-key").value = "";
+        showToast("কি মনু খেলা দেখতে আসছো। 🍃");
+        toggleApiKeyModal();
+      }
+
+      // Intercept Fetch to handle API Key and Token Limits
+      const originalFetch = window.fetch;
+      window.fetch = async function (...args) {
+        let url = args[0];
+        let config = args[1] || {};
+
+        // Check if this is a Groq API call
+        if (typeof url === "string" && url.includes("api.groq.com")) {
+          const userKey = localStorage.getItem("user_groq_api_key");
+          if (userKey) {
+            if (!config.headers) config.headers = {};
+            config.headers["Authorization"] = `Bearer ${userKey}`;
+          }
+
+          try {
+            const response = await originalFetch(url, config);
+
+            if (response.status === 429) {
+              // Token Limit Reached
+              showModal(
+                "লিমিটের মধ্যে থাক ভাই! 😱",
+                "হায়রে! আমাদের আজকের ফ্রি লিমিট শেষ হয়ে গেছে। দয়া করে কিছুক্ষণ পর ট্রাই করুন অথবা নিজের Groq API চাবি যোগ করুন!",
+                "🔥",
+              );
+              // Custom modal action to open API Key settings
+              const btn = document.getElementById("modal-btn-main");
+              btn.innerText = "টাকা দে আগে 🔑";
+              btn.onclick = () => {
+                closeModal();
+                toggleApiKeyModal();
+              };
+              return response;
+            }
+            return response;
+          } catch (err) {
+            console.error("Groq intercept error:", err);
+            throw err;
+          }
+        }
+
+        return originalFetch.apply(this, args);
+      };
+    </script>
+  </body>
+</html>
